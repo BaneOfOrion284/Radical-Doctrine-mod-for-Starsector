@@ -1,0 +1,25 @@
+{
+    "id": "radicals",
+    "name": "Radical Doctrine",
+    "author": "BaneOfOrion",
+    "jars": [
+        "jar/RD_jar.jar"
+    ],
+    "version": "1.4.5",
+    "description": "some modded ships",
+    "gameVersion": "0.98.5a",
+    "dependencies": [
+		{
+			"id": "lw_lazylib",
+			"name": "LazyLib",
+		},
+		],
+
+		
+}
+
+Credits:
+	Kirb0o0: spritework
+	PureTilt:Code and implementation assistance
+	banano_of_doom_7070: Escort gantry code
+	vexlia.un_artist: project Amaranth hullmod icon

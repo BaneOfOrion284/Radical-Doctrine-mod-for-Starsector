@@ -1,0 +1,34 @@
+{
+	"id":"RD_crate",
+	"specClass":"missile",
+	"missileType":"BOMB",
+	"sprite":"graphics/missiles/RD_escort_crate.png",
+	"size":[12,24],	
+	"center":[6,12],
+	"collisionRadius":12,
+	"collisionClass":"NONE",
+	"explosionColor":[255,100,100,255],  # purely visual, will get a white additively blended core on top of this color
+	"explosionRadius":500, # purely visual
+	"behaviorSpec":{"behavior":"PROXIMITY_FUSE",
+					"slowToMaxSpeed":true,
+					"range":50,
+					#"projectileRange":600, # only needed if not a missile
+					"debrisSmall":7,
+					"debrisMedium":0,
+					"debrisLarge":0,
+					"smokeSpec":{"particleSizeMin":5.0,
+								 "particleSizeRange":5.0,
+								 "cloudParticleCount":11,
+								 "cloudDuration":1.0,
+								 "cloudRadius":10.0,
+								 "blowbackParticleCount":0,
+								 "blowbackDuration":0,
+								 "blowbackLength":0,
+								 "blowbackSpread":0,
+								 "particleColor":[100,100,100,200]}
+					},				    		  
+	"engineSpec":{"turnAcc":0,
+				  "turnRate":0,
+				  "acc":20,
+				  "dec":20}
+}
