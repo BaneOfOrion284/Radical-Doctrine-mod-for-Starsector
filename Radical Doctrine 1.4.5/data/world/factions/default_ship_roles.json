@@ -1,0 +1,17 @@
+{
+
+	"combatSmall":{
+		"RD_instigator_attack":5,
+		"RD_thug_attack":4,
+		"RD_thug_support":4,
+		"RD_thug_overdriven":2,
+			},
+	"combatMedium":{
+		"RD_longhorn_assault":5,	
+	},
+
+	"carrierLarge":{
+		"RD_admin_defense":2.5, 
+		"RD_admin_overlord":2.5
+	},
+}
